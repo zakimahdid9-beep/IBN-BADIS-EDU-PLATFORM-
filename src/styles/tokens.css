@@ -1,0 +1,153 @@
+/* ==========================================================================
+   IBN BADIS EDUCATIONAL PLATFORM — DESIGN TOKENS
+   Central source of truth for colors, typography, elevations, and layout.
+   ========================================================================== */
+
+:root {
+  /* Brand Palette — Imperial Purple & Violet */
+  --color-primary-50: #f5f3ff;
+  --color-primary-100: #ede9fe;
+  --color-primary-200: #ddd6fe;
+  --color-primary-300: #c4b5fd;
+  --color-primary-400: #a78bfa;
+  --color-primary-500: #8b5cf6;
+  --color-primary-600: #7c3aed;
+  --color-primary-700: #6d28d9;
+  --color-primary-800: #4c1d95;
+  --color-primary-900: #2e1065;
+  --color-primary-950: #190938;
+
+  /* Brand Palette — Algerian Amber & Sun Gold */
+  --color-gold-50: #fffbeb;
+  --color-gold-100: #fef3c7;
+  --color-gold-200: #fde68a;
+  --color-gold-300: #fcd34d;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+  --color-gold-600: #d97706;
+  --color-gold-700: #b45309;
+  --color-gold-800: #92400e;
+  --color-gold-900: #78350f;
+
+  /* Semantic Status */
+  --color-success: #10b981;
+  --color-success-bg: rgba(16, 185, 129, 0.15);
+  --color-info: #0284c7;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+
+  /* Typography Families */
+  --font-arabic: 'Readex Pro', 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-latin: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Spacing System */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Border Radii */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.75rem;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Z-Index Layers */
+  --z-negative: -1;
+  --z-base: 1;
+  --z-elevated: 10;
+  --z-sticky: 50;
+  --z-drawer: 80;
+  --z-modal: 100;
+  --z-toast: 120;
+}
+
+/* ==========================================================================
+   THEME: DARK MODE (Default per reference images)
+   ========================================================================== */
+html[data-theme='dark'] {
+  --bg-canvas: #0c0919;
+  --bg-surface: #140f2b;
+  --bg-surface-elevated: #1e173d;
+  --bg-card: rgba(28, 22, 58, 0.65);
+  --bg-card-hover: rgba(38, 30, 77, 0.85);
+  --bg-glass: rgba(19, 14, 40, 0.72);
+  --bg-topbar: #100b24;
+
+  --text-primary: #ffffff;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #0c0919;
+
+  --border-subtle: rgba(139, 92, 246, 0.18);
+  --border-medium: rgba(139, 92, 246, 0.32);
+  --border-gold: rgba(245, 158, 11, 0.4);
+  --border-glass: rgba(255, 255, 255, 0.08);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px -4px rgba(0, 0, 0, 0.45), 0 0 16px rgba(124, 58, 237, 0.15);
+  --shadow-lg: 0 16px 40px -8px rgba(0, 0, 0, 0.6), 0 0 32px rgba(124, 58, 237, 0.22);
+  --shadow-glow-purple: 0 0 28px rgba(124, 58, 237, 0.45);
+  --shadow-glow-gold: 0 0 28px rgba(245, 158, 11, 0.35);
+
+  --grad-primary-btn: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 50%, #6d28d9 100%);
+  --grad-primary-btn-hover: linear-gradient(135deg, #9d75ff 0%, #8b5cf6 50%, #7c3aed 100%);
+  --grad-gold-btn: linear-gradient(135deg, #fbbf24 0%, #f59e0b 60%, #d97706 100%);
+  --grad-card: linear-gradient(145deg, rgba(35, 28, 70, 0.6) 0%, rgba(18, 14, 38, 0.7) 100%);
+  --grad-hero-text: linear-gradient(135deg, #ffffff 0%, #f1f0ff 40%, #fbbf24 100%);
+  --grad-gold-text: linear-gradient(135deg, #fde68a 0%, #f59e0b 60%, #d97706 100%);
+  --grad-purple-text: linear-gradient(135deg, #c4b5fd 0%, #8b5cf6 100%);
+}
+
+/* ==========================================================================
+   THEME: LIGHT MODE
+   ========================================================================== */
+html[data-theme='light'] {
+  --bg-canvas: #f8f7fd;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f3f0fb;
+  --bg-card: rgba(255, 255, 255, 0.9);
+  --bg-card-hover: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.85);
+  --bg-topbar: #231346;
+
+  --text-primary: #171033;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  --border-subtle: rgba(124, 58, 237, 0.12);
+  --border-medium: rgba(124, 58, 237, 0.25);
+  --border-gold: rgba(217, 119, 6, 0.35);
+  --border-glass: rgba(0, 0, 0, 0.06);
+
+  --shadow-sm: 0 2px 8px rgba(124, 58, 237, 0.06);
+  --shadow-md: 0 8px 24px -4px rgba(124, 58, 237, 0.1), 0 2px 6px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 20px 48px -12px rgba(124, 58, 237, 0.16), 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-glow-purple: 0 0 24px rgba(124, 58, 237, 0.25);
+  --shadow-glow-gold: 0 0 24px rgba(245, 158, 11, 0.25);
+
+  --grad-primary-btn: linear-gradient(135deg, #7c3aed 0%, #6d28d9 60%, #4c1d95 100%);
+  --grad-primary-btn-hover: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 60%, #5b21b6 100%);
+  --grad-gold-btn: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  --grad-card: linear-gradient(145deg, #ffffff 0%, #fbfaff 100%);
+  --grad-hero-text: linear-gradient(135deg, #171033 0%, #3b1e78 60%, #b45309 100%);
+  --grad-gold-text: linear-gradient(135deg, #b45309 0%, #d97706 60%, #f59e0b 100%);
+  --grad-purple-text: linear-gradient(135deg, #6d28d9 0%, #4c1d95 100%);
+}

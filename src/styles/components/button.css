@@ -1,0 +1,194 @@
+/* ==========================================================================
+   BUTTON COMPONENT STYLES
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transition-base);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* Sizes */
+.btn-sm {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.8125rem;
+}
+
+.btn-md {
+  padding: 0.65rem 1.4rem;
+  font-size: 0.9375rem;
+}
+
+.btn-lg {
+  padding: 0.85rem 2rem;
+  font-size: 1.0625rem;
+}
+
+/* Variant: Primary Glow (Purple to Magenta/Violet) */
+.btn-primary-glow {
+  background: var(--grad-primary-btn);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 4px 18px rgba(124, 58, 237, 0.45);
+}
+
+.btn-primary-glow:hover {
+  background: var(--grad-primary-btn-hover);
+  box-shadow: 0 6px 24px rgba(124, 58, 237, 0.65);
+  transform: translateY(-2px);
+}
+
+/* Variant: Gold (Vibrant Amber / Sun Gold) */
+.btn-gold {
+  background: var(--grad-gold-btn);
+  color: #170e2b;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 18px rgba(245, 158, 11, 0.4);
+}
+
+.btn-gold:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 6px 24px rgba(245, 158, 11, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Variant: Secondary Outline */
+.btn-secondary-outline {
+  background: rgba(124, 58, 237, 0.08);
+  color: var(--text-primary);
+  border: 1px solid var(--border-medium);
+  backdrop-filter: blur(8px);
+}
+
+.btn-secondary-outline:hover {
+  background: rgba(124, 58, 237, 0.18);
+  border-color: var(--color-primary-500);
+  transform: translateY(-2px);
+}
+
+/* Variant: Glass */
+.btn-glass {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(12px);
+}
+
+.btn-glass:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-medium);
+  transform: translateY(-2px);
+}
+
+/* Variant: Ghost */
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+}
+
+.btn-ghost:hover {
+  color: var(--text-primary);
+  background: rgba(124, 58, 237, 0.08);
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Variant: Shiny */
+@property --shiny-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes shiny-spin {
+  0% { --shiny-angle: 0deg; }
+  100% { --shiny-angle: 360deg; }
+}
+
+@keyframes shiny-sweep {
+  0% { background-position: 200% center; }
+  100% { background-position: -200% center; }
+}
+
+.btn-shiny {
+  --shiny-accent: #7c3aed; /* Primary color */
+  --shiny-accent-soft: #c4b5fd;
+  --shiny-bg: #1e1b4b; /* Deep background */
+  
+  background: var(--shiny-bg);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+}
+
+.btn-shiny::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  z-index: -1;
+  background: conic-gradient(
+    from var(--shiny-angle), 
+    transparent 50%, 
+    var(--shiny-accent-soft) 80%, 
+    var(--shiny-accent) 100%
+  );
+  animation: shiny-spin 3s linear infinite;
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  padding: 2px;
+}
+
+.btn-shiny::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    110deg, 
+    transparent 20%, 
+    rgba(255,255,255,0.15) 40%, 
+    rgba(255,255,255,0.3) 50%, 
+    rgba(255,255,255,0.15) 60%, 
+    transparent 80%
+  );
+  background-size: 200% 100%;
+  animation: shiny-sweep 4s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.btn-shiny:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 30px rgba(124, 58, 237, 0.6), inset 0 1px 2px rgba(255, 255, 255, 0.2);
+  background: #2e1065;
+}

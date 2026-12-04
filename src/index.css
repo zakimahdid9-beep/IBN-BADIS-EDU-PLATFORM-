@@ -1,0 +1,27 @@
+/* ==========================================================================
+   IBN BADIS EDUCATIONAL PLATFORM — MAIN STYLESHEET ENTRY
+   ========================================================================== */
+
+@import './styles/tokens.css';
+@import './styles/base.css';
+@import './styles/utilities.css';
+@import './styles/components/button.css';
+@import './styles/components/layout.css';
+@import './styles/components/sections.css';
+@import './styles/components/auth.css';
+@import './styles/components/admin.css';
+@import './styles/components/teacher.css';
+@import './styles/components/student-portal.css';
+
+/* App Container */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow-x: hidden;
+}
+
+#main-content {
+  flex: 1;
+}

@@ -1,0 +1,32 @@
+export const schoolInfo = {
+  nameAr: 'المنصة التعليمية جيل ابن باديس',
+  nameFr: 'Plateforme Éducative Génération Ibn Badis',
+  nameEn: 'Ibn Badis Educational Platform',
+  founderInspiration: 'الإمام المصلح عبد الحميد بن باديس',
+  phoneAdministration: '0664 31 44 21',
+  phoneAdministrationRaw: '+213664314421',
+  phonePrimary: '0664 31 44 21', // Updated official administration phone
+  phonePrimaryRaw: '+213664314421',
+  phoneSecondary: '0674 83 87 57',
+  phoneSecondaryRaw: '+213674838757',
+  phoneTertiary: '0779 19 46 38',
+  phoneTertiaryRaw: '+213779194638',
+  whatsappRaw: '213664314421',
+  locationAr: 'حي 16 أفريل 1940 (لاسيتي)',
+  locationFr: 'Cité 16 Avril 1940 (La Cité)',
+  locationEn: '16 April 1940 District (La Cité)',
+  googleMapsUrl: 'https://maps.app.goo.gl/andpTzX5SG6uF4B19',
+  academicYear: '2026 / 2027',
+  social: {
+    facebookUrl: 'https://www.facebook.com/share/19Kmqu9CVt/',
+    facebookName: 'المنصة التعليمية جيل ابن باديس',
+    instagramUrl: 'https://www.instagram.com/iben.badis.generation_school?stkn=MXVmNWFjNjZ4cmJ2MQ==',
+    instagramHandle: '@iben.badis.generation_school',
+  },
+  stats: {
+    successRate: '99.2%',
+    studentsHelped: '1200+',
+    expertTeachers: '10',
+    curriculumAdherence: '100%',
+  },
+};
