@@ -1,4 +1,4 @@
-# React + TypeScript + Vite
+# Jil Ibn Badis | Educational Platform
 
 Jil Ibn Badis | Educational Platform
 
